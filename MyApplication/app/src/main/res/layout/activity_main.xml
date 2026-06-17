@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <EditText
+        android:id="@+id/fromCurrencyEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="変換元通貨 (例: USD)" />
+
+    <EditText
+        android:id="@+id/toCurrencyEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="変換先通貨 (例: JPY)"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/fetchButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="為替レート取得"
+        android:layout_marginTop="12dp" />
+
+    <TextView
+        android:id="@+id/exchangeRateText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="レートを表示します"
+        android:textSize="18sp"
+        android:layout_marginTop="16dp" />
+</LinearLayout>
